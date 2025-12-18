@@ -20,12 +20,6 @@ public static class MauiProgram
         return builder.Build();
     }
 
-    /// <summary>
-    /// Registers pages for navigation using Prism
-    /// - Update App.xaml.cs to use not implement <c>CreateWindow</c>
-    /// - Update FeatureOnePage.xaml.cs to use the default constructor
-    /// - Update MainPage.xaml.cs to use the default constructor
-    /// </summary>
     private static MauiAppBuilder SetupWithMaui(this MauiAppBuilder builder)
     {
         builder.Services.AddTransient<MainPage>();
